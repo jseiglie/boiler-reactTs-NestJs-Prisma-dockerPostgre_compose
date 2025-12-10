@@ -10,6 +10,7 @@ import { LocalStrategy } from './strategies/local.strategy';
 import { JwtStrategy } from './strategies/jwt.strategy';
 import { RefreshTokenStrategy } from './strategies/refresh.strategy';
 import { GoogleStrategy } from './strategies/google.strategy';
+import { TokenCleanupService } from './token-cleanup.service';
 
 @Module({
     imports: [
@@ -21,7 +22,7 @@ import { GoogleStrategy } from './strategies/google.strategy';
         }),
     ],
     controllers: [AuthController],
-    providers: [AuthService, LocalStrategy, JwtStrategy, PrismaService, RefreshTokenStrategy, GoogleStrategy],
+    providers: [AuthService, LocalStrategy, JwtStrategy, PrismaService, RefreshTokenStrategy, GoogleStrategy, TokenCleanupService],
     exports: [AuthService],
 })
 export class AuthModule { }
