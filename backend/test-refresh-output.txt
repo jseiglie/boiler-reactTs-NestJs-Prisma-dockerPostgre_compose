@@ -1,0 +1,272 @@
+  console.log
+    [32m✔[0m [33mConsole Ninja[0m extension is connected to [33mNest.js[0m, see [36mhttps://tinyurl.com/2vt8jxzw[0m
+
+      at new kO (C:/Users/jseig/.antigravity/extensions/wallabyjs.console-ninja-1.0.500-universal/out/buildHook/index.js:1:4283813)
+
+FAIL test/refresh.e2e-spec.ts
+  ● Refresh Token (e2e) › 1. Create User
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+  ● Refresh Token (e2e) › 2. Login Device A and Device B
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+  ● Refresh Token (e2e) › 3. Refresh Device A
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+  ● Refresh Token (e2e) › 4. Logout Device A
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+  ● Refresh Token (e2e) › 5. Fail to refresh Device A after logout
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+  ● Refresh Token (e2e) › 6. Device B should still work
+
+    Nest can't resolve dependencies of the AuthService (UsersService, JwtService, ?). Please make sure that the argument PrismaService at index [2] is available in the AuthModule context.
+
+    Potential solutions:
+    - Is AuthModule a valid NestJS module?
+    - If PrismaService is a provider, is it part of the current AuthModule?
+    - If PrismaService is exported from a separate @Module, is that module imported within AuthModule?
+      @Module({
+        imports: [ /* the Module containing PrismaService */ ]
+      })
+
+    For more common dependency resolution issues, see: https://docs.nestjs.com/faq/common-errors
+
+    [0m [90m 11 |[39m
+     [90m 12 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 13 |[39m         [36mconst[39m moduleFixture[33m:[39m [33mTestingModule[39m [33m=[39m [36mawait[39m [33mTest[39m[33m.[39mcreateTestingModule({
+     [90m    |[39m                                              [31m[1m^[22m[39m
+     [90m 14 |[39m             imports[33m:[39m [[33mAppModule[39m][33m,[39m
+     [90m 15 |[39m         })[33m.[39mcompile()[33m;[39m
+     [90m 16 |[39m[0m
+
+      at TestingInjector.lookupComponentInParentModules (../node_modules/@nestjs/core/injector/injector.js:286:19)
+      at TestingInjector.resolveComponentWrapper (../node_modules/@nestjs/testing/testing-injector.js:19:45)
+      at resolveParam (../node_modules/@nestjs/core/injector/injector.js:140:38)
+          at async Promise.all (index 2)
+      at TestingInjector.resolveConstructorParams (../node_modules/@nestjs/core/injector/injector.js:169:27)
+      at TestingInjector.loadInstance (../node_modules/@nestjs/core/injector/injector.js:75:13)
+      at TestingInjector.loadProvider (../node_modules/@nestjs/core/injector/injector.js:103:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:56:13
+          at async Promise.all (index 3)
+      at TestingInstanceLoader.createInstancesOfProviders (../node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+      at ../node_modules/@nestjs/core/injector/instance-loader.js:40:13
+          at async Promise.all (index 6)
+      at TestingInstanceLoader.createInstances (../node_modules/@nestjs/core/injector/instance-loader.js:39:9)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/core/injector/instance-loader.js:22:13)
+      at TestingInstanceLoader.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-instance-loader.js:9:9)
+      at TestingModuleBuilder.createInstancesOfDependencies (../node_modules/@nestjs/testing/testing-module.builder.js:118:9)
+      at TestingModuleBuilder.compile (../node_modules/@nestjs/testing/testing-module.builder.js:74:9)
+      at Object.<anonymous> (refresh.e2e-spec.ts:13:46)
+
+
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'close')
+
+    [0m [90m 20 |[39m
+     [90m 21 |[39m     afterAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 22 |[39m         [36mawait[39m app[33m.[39mclose()[33m;[39m
+     [90m    |[39m                   [31m[1m^[22m[39m
+     [90m 23 |[39m     })[33m;[39m
+     [90m 24 |[39m
+     [90m 25 |[39m     [36mlet[39m deviceA[33m:[39m any[33m;[39m[0m
+
+      at Object.<anonymous> (refresh.e2e-spec.ts:22:19)
+
+Test Suites: 1 failed, 1 total
+Tests:       6 failed, 6 total
+Snapshots:   0 total
+Time:        1.691 s, estimated 2 s
+Ran all test suites matching test/refresh.e2e-spec.ts.
