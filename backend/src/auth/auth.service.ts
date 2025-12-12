@@ -51,7 +51,11 @@ export class AuthService {
 
     async login(user: any) {
         // If user came from GoogleStrategy, it's the User entity.
-        return this.getTokens(user.id, user.email);
+        const tokens = await this.getTokens(user.id, user.email);
+        return {
+            user,
+            ...tokens,
+        };
     }
 
     async logout(userId: number, refreshToken: string) {

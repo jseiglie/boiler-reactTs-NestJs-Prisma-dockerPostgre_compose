@@ -1,43 +1,23 @@
-import { useState, useEffect } from 'react';
-import { Routes, Route, Link } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout/Layout';
+import Home from './pages/Home/Home';
+import Users from './pages/Users/Users';
+import Login from './pages/Login/Login';
+import Register from './pages/Register/Register';
+import Profile from './pages/Profile/Profile';
 import './App.css';
-
-function Home() {
-  return (
-    <div>
-      <h1>Home</h1>
-      <Link to="/users">Go to Users</Link>
-    </div>
-  );
-}
-
-function Users() {
-  const [users, setUsers] = useState<any[]>([]);
-
-  useEffect(() => {
-    fetch('http://localhost:3000/users')
-      .then(res => res.json())
-      .then(setUsers)
-      .catch(err => console.error(err));
-  }, []);
-
-  return (
-    <div>
-      <h1>Users</h1>
-      <Link to="/">Go to Home</Link>
-      <ul>
-        {users.map((u, i) => <li key={i}>{JSON.stringify(u)}</li>)}
-      </ul>
-    </div>
-  );
-}
 
 function App() {
   return (
     <div className="App">
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/users" element={<Users />} />
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="users" element={<Users />} />
+          <Route path="login" element={<Login />} />
+          <Route path="register" element={<Register />} />
+          <Route path="profile" element={<Profile />} />
+        </Route>
       </Routes>
     </div>
   );
