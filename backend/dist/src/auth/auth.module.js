@@ -18,6 +18,7 @@ const local_strategy_1 = require("./strategies/local.strategy");
 const jwt_strategy_1 = require("./strategies/jwt.strategy");
 const refresh_strategy_1 = require("./strategies/refresh.strategy");
 const google_strategy_1 = require("./strategies/google.strategy");
+const token_cleanup_service_1 = require("./token-cleanup.service");
 let AuthModule = class AuthModule {
 };
 exports.AuthModule = AuthModule;
@@ -32,7 +33,7 @@ exports.AuthModule = AuthModule = __decorate([
             }),
         ],
         controllers: [auth_controller_1.AuthController],
-        providers: [auth_service_1.AuthService, local_strategy_1.LocalStrategy, jwt_strategy_1.JwtStrategy, prisma_service_1.PrismaService, refresh_strategy_1.RefreshTokenStrategy, google_strategy_1.GoogleStrategy],
+        providers: [auth_service_1.AuthService, local_strategy_1.LocalStrategy, jwt_strategy_1.JwtStrategy, prisma_service_1.PrismaService, refresh_strategy_1.RefreshTokenStrategy, google_strategy_1.GoogleStrategy, token_cleanup_service_1.TokenCleanupService],
         exports: [auth_service_1.AuthService],
     })
 ], AuthModule);

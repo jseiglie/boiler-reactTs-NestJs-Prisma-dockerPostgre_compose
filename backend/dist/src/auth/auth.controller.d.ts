@@ -5,6 +5,7 @@ export declare class AuthController {
     login(req: any): Promise<{
         access_token: string;
         refresh_token: string;
+        user: any;
     }>;
     logout(req: any, body: {
         refreshToken: string;
@@ -18,5 +19,6 @@ export declare class AuthController {
     googleAuthRedirect(req: any): Promise<{
         access_token: string;
         refresh_token: string;
+        user: any;
     }>;
 }

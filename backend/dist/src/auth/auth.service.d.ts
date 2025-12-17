@@ -23,6 +23,7 @@ export declare class AuthService {
     login(user: any): Promise<{
         access_token: string;
         refresh_token: string;
+        user: any;
     }>;
     logout(userId: number, refreshToken: string): Promise<void>;
     refreshTokens(userId: number, refreshToken: string): Promise<{

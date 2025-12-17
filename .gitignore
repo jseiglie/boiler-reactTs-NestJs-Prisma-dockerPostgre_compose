@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+!backend_config/
+!backend_config/.env
+!backend_config/.secret
+!frontend_config/
+!frontend_config/.env
+!frontend_config/.secret
+!frontend/
+!frontend/.env
+!frontend/.secret
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Backend specific
+backend/dist
+backend/node_modules
+
+# Frontend specific
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Storybook
+storybook-static/
+
+# Docker
+docker-compose.override.yml
+
+# Terraform
+terraform/*.tfvars
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+*.tfplan
+
